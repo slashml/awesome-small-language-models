@@ -99,6 +99,7 @@ For training, GPU memory requirements are typically higher. Using techniques lik
 
 ## Community Projects
 
+- [Off Grid AI Mobile](https://github.com/off-grid-ai/OGAM) - Open-source iPhone and Android app that runs small language models on the device for offline chat, vision and voice
 - [Add your awesome community projects here!]
 
 
