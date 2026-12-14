@@ -99,6 +99,7 @@ For training, GPU memory requirements are typically higher. Using techniques lik
 
 ## Community Projects
 
+- [Room Temp](https://github.com/EricFinland/room-temp) - Joke chatbot that runs SmolLM2-360M entirely in the browser with Transformers.js and answers every question wrong on purpose
 - [Add your awesome community projects here!]
 
 
