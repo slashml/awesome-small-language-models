@@ -25,6 +25,7 @@ A curated list of awesome resources, tools, and projects related to small langua
 - [FLAN-T5 Small](https://huggingface.co/google/flan-t5-small) - A smaller version of the FLAN-T5 model
 - [DistilGPT2](https://huggingface.co/distilgpt2) - A distilled version of GPT-2
 - [BERT-Mini](https://huggingface.co/prajjwal1/bert-mini) - A smaller BERT model with 4 layers
+- [Terminus 1](https://huggingface.co/compactintelligence-ai/Terminus-1-GGUF) - A 1.57B open-weights model for English + 7 Indian languages, 1.30 GB Q4_K_M, ~22 tok/s on 4 CPU threads
 
 ## Frameworks and Tools
 
