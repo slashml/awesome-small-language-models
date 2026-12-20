@@ -100,6 +100,7 @@ For training, GPU memory requirements are typically higher. Using techniques lik
 ## Community Projects
 
 - [Add your awesome community projects here!]
+- [Alfa 1](https://huggingface.co/alvar-legaz/Alfa-1-0.5B) - Bilingual Spanish/English 0.5B model pretrained from scratch on a single consumer GPU; open weights (Apache 2.0), GGUF and [technical report](https://arxiv.org/abs/2612.14880)
 
 
 ## Contributing
